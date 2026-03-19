@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>De-Extinct | Mammoth</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap JS is needed to make the image slider work -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>De-Extinct Gallery</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../gallery.html">Gallery</a>
+            <a href="../newsletter.html">Newsletter</a>
+        </nav>
+    </header>
+
+    <main class="container mt-4 mb-5">
+        
+        <!-- Top Section: Bootstrap Image Slider -->
+        <div id="mySlider" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://th-thumbnailer.cdn-si-edu.com/76JcE9MKNw2qSzpYWNRiSVLELDg=/1072x720/filters:no_upscale():focal(720x533:721x534)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/51/e9/51e9c7d8-440a-46c8-88be-eec9ee55f2a0/mammoth_painting_havens_web.jpg" class="d-block w-100" alt="Mammoth 1" style="height: 400px; object-fit: scale-down;">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://norwegianscitechnews.com/wp-content/uploads/2018/02/mammut-3-foto-colourbox-1100x550.jpg" class="d-block w-100" alt="Mammoth 2" style="height: 400px; object-fit: scale-down;">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#mySlider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mySlider" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- Bottom Section: Flexbox Staggered Layout from your drawing -->
+        <div class="flex-container">
+            <!-- Left Box (Higher) -->
+            <div class="info-box">
+                <h3>Fast Facts</h3>
+                <hr>
+                <p><strong>Species:</strong> Woolly Mammoth</p>
+                <p><strong>Extinct:</strong> ~4,000 Years Ago</p>
+                <p><strong>Habitat:</strong> Arctic Tundra</p>
+            </div>
+
+            <!-- Right Box (Lower / Staggered) -->
+            <div class="info-box box-lower">
+                <h3>About</h3>
+                <hr>
+                <p>The woolly mammoth was a large, cold-adapted elephant species that lived during the Ice Age. Scientists are working to bring it back by editing the DNA of Asian elephants to create a cold-resistant hybrid.</p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="foot">
+        <p class="rights">&copy; 2024 De-Extinct Gallery. All rights reserved.</p>
+        <div class="news letter">
+            <a href="../newsletter.html" class="signup">Click here to sign up for news letter</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>
